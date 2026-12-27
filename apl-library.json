@@ -1,0 +1,20 @@
+{
+  "name": "cogniweave",
+  "package": "cogniweave",
+  "version": "1.0.0",
+  "title": "مكتبة cogniweave للغة APL",
+  "description": "مكتبة cogniweave للغة APL. كلمات عربية للغة APL تلف حزمة cogniweave.",
+  "entry": "cogniweave_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "cogniweave"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "cogniweave"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-cogniweave"
+}
